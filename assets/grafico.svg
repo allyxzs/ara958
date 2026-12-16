@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="100%" height="100%" fill="#4a2f1b"/>
+<rect y="70" width="100%" height="90" fill="#5d3d24"/>
+<rect y="250" width="100%" height="90" fill="#3d2716"/>
+<text x="24" y="36" font-family="Georgia,serif" font-size="21" fill="#f3e2c7">ARA 958 · O enxame trabalhando (simulação)</text>
+<text x="24" y="58" font-family="monospace" font-size="12" fill="#d9bd93">96 entregas · cobertura 31.4% · 5 falhas toleradas · seed 958</text>
+<line x1="70" y1="390" x2="780" y2="390" stroke="#d9bd93" stroke-width="2"/>
+<line x1="70" y1="70" x2="70" y2="390" stroke="#d9bd93" stroke-width="2"/>
+<polyline points="70.0,390.0 114.4,338.5 158.8,307.8 203.1,294.0 247.5,291.8 291.9,291.8 336.2,291.8 380.6,291.8 425.0,291.8 469.4,291.8 513.8,291.8 558.1,291.8 602.5,291.8 646.9,289.5 691.2,289.5 735.6,289.5 780.0,289.5" fill="none" stroke="#e0a458" stroke-width="3"/>
+<polyline points="70.0,390.0 114.4,390.0 158.8,390.0 203.1,390.0 247.5,390.0 291.9,306.7 336.2,276.7 380.6,276.7 425.0,276.7 469.4,266.7 513.8,186.7 558.1,173.3 602.5,173.3 646.9,173.3 691.2,133.3 735.6,76.7 780.0,70.0" fill="none" stroke="#a8d08d" stroke-width="3.5"/>
+<text x="70" y="410" text-anchor="middle" font-family="monospace" font-size="11" fill="#d9bd93">0</text>
+<text x="248" y="410" text-anchor="middle" font-family="monospace" font-size="11" fill="#d9bd93">100</text>
+<text x="425" y="410" text-anchor="middle" font-family="monospace" font-size="11" fill="#d9bd93">200</text>
+<text x="602" y="410" text-anchor="middle" font-family="monospace" font-size="11" fill="#d9bd93">300</text>
+<text x="780" y="410" text-anchor="middle" font-family="monospace" font-size="11" fill="#d9bd93">400</text>
+<text x="70" y="432" font-family="monospace" font-size="11" fill="#d9bd93">passos da simulação</text>
+<circle cx="560" cy="86" r="6" fill="#a8d08d"/>
+<text x="572" y="90" font-family="monospace" font-size="12" fill="#f3e2c7">entregas acumuladas (máx. 96)</text>
+<circle cx="560" cy="110" r="6" fill="#e0a458"/>
+<text x="572" y="114" font-family="monospace" font-size="12" fill="#f3e2c7">cobertura da arena (%)</text>
+<text x="24" y="446" font-family="monospace" font-size="11" fill="#d9bd93">regras locais + feromônio + falhas · modelo de brinquedo rotulado</text>
+</svg>
